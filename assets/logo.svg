@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 54" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">LogicStep Consulting</title>
+  <g fill="none" stroke-linecap="square" stroke-width="3">
+    <path d="M4 4v19h17v27h24" stroke="#172f2c"/>
+    <path d="M23 4h22v19" stroke="#a03e28"/>
+  </g>
+  <text x="57" y="29" fill="#172f2c" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="-1.2">LogicStep</text>
+  <text x="59" y="45" fill="#172f2c" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2.2">CONSULTING</text>
+</svg>
